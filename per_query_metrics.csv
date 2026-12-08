@@ -1,0 +1,25 @@
+query,model,ground_truth_size,Precision@10,Recall@10,MAP@10,MRR@10,NDCG@10
+hearty casserole for dinner,semantic,288536,0.8,3e-05,0.6485,1.0,0.7917
+hearty casserole for dinner,tfidf,288536,0.8,3e-05,0.6709,1.0,0.8201
+hearty casserole for dinner,random,288536,0.553,2e-05,0.3771,0.7236,0.5507
+protein-packed post-workout meal,semantic,144109,0.2,1e-05,0.125,1.0,0.2895
+protein-packed post-workout meal,tfidf,144109,0.0,0.0,0.0,0.0,0.0
+protein-packed post-workout meal,random,144109,0.272,2e-05,0.1308,0.4777,0.271
+quick meal with pantry staples,semantic,222300,0.7,3e-05,0.5208,1.0,0.7094
+quick meal with pantry staples,tfidf,222300,0.5,2e-05,0.3222,1.0,0.5442
+quick meal with pantry staples,random,222300,0.43,2e-05,0.2551,0.6329,0.428
+healthy weeknight dinner for busy parents,semantic,253730,0.9,4e-05,0.8664,1.0,0.9266
+healthy weeknight dinner for busy parents,tfidf,253730,0.8,3e-05,0.6592,1.0,0.8116
+healthy weeknight dinner for busy parents,random,253730,0.487,2e-05,0.312,0.6942,0.4891
+filling vegetarian meal high in iron,semantic,46660,0.9,0.00019,0.8789,1.0,0.9306
+filling vegetarian meal high in iron,tfidf,46660,0.1,2e-05,0.0111,0.1111,0.0663
+filling vegetarian meal high in iron,random,46660,0.089,2e-05,0.0331,0.2302,0.0919
+spicy asian-inspired dish,semantic,195773,1.0,5e-05,1.0,1.0,1.0
+spicy asian-inspired dish,tfidf,195773,0.9,5e-05,0.89,1.0,0.9337
+spicy asian-inspired dish,random,195773,0.375,2e-05,0.2084,0.5826,0.3736
+special occasion roasted meat,semantic,154046,0.8,5e-05,0.7764,1.0,0.863
+special occasion roasted meat,tfidf,154046,0.1,1e-05,0.0111,0.1111,0.0663
+special occasion roasted meat,random,154046,0.295,2e-05,0.1475,0.5075,0.2946
+crispy baked finger foods,semantic,34292,0.5,0.00015,0.3544,1.0,0.5645
+crispy baked finger foods,tfidf,34292,0.1,3e-05,0.05,0.5,0.1389
+crispy baked finger foods,random,34292,0.061,2e-05,0.0203,0.1498,0.0604

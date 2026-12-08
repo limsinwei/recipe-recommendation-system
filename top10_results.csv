@@ -1,0 +1,161 @@
+query,model,rank,recipe_id,name,category,relevant
+hearty casserole for dinner,semantic,1,316474,Dude Where's My Casserole?,One Dish Meal,True
+hearty casserole for dinner,semantic,2,189114,Comfort Casserole,Vegetable,False
+hearty casserole for dinner,semantic,3,384061,Cupboard is Bare Casserole,One Dish Meal,True
+hearty casserole for dinner,semantic,4,17524,The Best Casserole Ever!,One Dish Meal,True
+hearty casserole for dinner,semantic,5,503374,Weekend Casserole Delight,One Dish Meal,True
+hearty casserole for dinner,semantic,6,103119,"Sylvia's ""whatever"" Casserole",One Dish Meal,True
+hearty casserole for dinner,semantic,7,133855,Pantry Comfort Casserole,One Dish Meal,True
+hearty casserole for dinner,semantic,8,420066,Sarasota's Quick and Hearty Cassoulet,< 30 Mins,False
+hearty casserole for dinner,semantic,9,410195,Tummy-Ache Casserole,One Dish Meal,True
+hearty casserole for dinner,semantic,10,52462,Comfort Casserole,One Dish Meal,True
+hearty casserole for dinner,tfidf,1,225754,Nacho Bake,Kid Friendly,True
+hearty casserole for dinner,tfidf,2,437847,Velveeta Nacho Bake,One Dish Meal,True
+hearty casserole for dinner,tfidf,3,361446,A Different Tuna Casserole,One Dish Meal,True
+hearty casserole for dinner,tfidf,4,458048,Chicken and Shells Dinner,< 60 Mins,False
+hearty casserole for dinner,tfidf,5,421764,Taco Bake,Weeknight,False
+hearty casserole for dinner,tfidf,6,196924,Tiny Turkey Dinner Cupcakes,Dessert,True
+hearty casserole for dinner,tfidf,7,223588,Tex Mex Kraft Dinner,One Dish Meal,True
+hearty casserole for dinner,tfidf,8,231471,Easy Tuna Mac Casserole,One Dish Meal,True
+hearty casserole for dinner,tfidf,9,109569,Cheesy Beefy Taco Bake,One Dish Meal,True
+hearty casserole for dinner,tfidf,10,338562,Macaroni and Cheese Taco Bake,One Dish Meal,True
+protein-packed post-workout meal,semantic,1,185277,Post Workout Shake,Smoothies,True
+protein-packed post-workout meal,semantic,2,251464,The Best Body Builder Pre/Post Workout Shake,Shakes,False
+protein-packed post-workout meal,semantic,3,363577,Post Workout Cookies Protein Oatmeal,Dessert,False
+protein-packed post-workout meal,semantic,4,464130,Chocolate Oatmeal Smoothie - the Perfect Post-Workout Breakfast,Smoothies,False
+protein-packed post-workout meal,semantic,5,206513,Protein Fitness Energy Bars,Lunch/Snacks,False
+protein-packed post-workout meal,semantic,6,410796,Post Workout Bar,Lunch/Snacks,False
+protein-packed post-workout meal,semantic,7,309845,"Protein Shake. Low in Fat, Vegan, Delicious",Breakfast,False
+protein-packed post-workout meal,semantic,8,523996,Protein Lunch Box,Lunch/Snacks,True
+protein-packed post-workout meal,semantic,9,256930,Homemade Protein Bars,Lunch/Snacks,False
+protein-packed post-workout meal,semantic,10,329021,Protein Bar,Lunch/Snacks,False
+protein-packed post-workout meal,tfidf,1,262504,Green Demon,Beverages,False
+protein-packed post-workout meal,tfidf,2,285047,43,Beverages,False
+protein-packed post-workout meal,tfidf,3,284863,Almen Almen,Beverages,False
+protein-packed post-workout meal,tfidf,4,259249,Mold,Beverages,False
+protein-packed post-workout meal,tfidf,5,286451,Brothel,Beverages,False
+protein-packed post-workout meal,tfidf,6,286537,Brazilian Sunrise,Beverages,False
+protein-packed post-workout meal,tfidf,7,515477,Cabbage-Free Protein-Packed Cole Slaw,< 30 Mins,False
+protein-packed post-workout meal,tfidf,8,259579,Sewer Pipe,Beverages,False
+protein-packed post-workout meal,tfidf,9,258442,Blue Lime Ghost,Beverages,False
+protein-packed post-workout meal,tfidf,10,449052,Protein Packed Italian Dip,Kid Friendly,False
+quick meal with pantry staples,semantic,1,46198,Quick Healthy Breakfast Sandwich,Breakfast,True
+quick meal with pantry staples,semantic,2,14494,Hot Breakfast to Go,Breakfast,False
+quick meal with pantry staples,semantic,3,279144,"Healthy, Low-Fat Breakfast Sandwich ""on-The-Go""",Beverages,True
+quick meal with pantry staples,semantic,4,84357,Our Breakfast Mix of Leftovers,One Dish Meal,True
+quick meal with pantry staples,semantic,5,281827,Back-From-The-Bar Snack,Breakfast,True
+quick meal with pantry staples,semantic,6,523996,Protein Lunch Box,Lunch/Snacks,False
+quick meal with pantry staples,semantic,7,155168,Lunch in a Loaf,Lunch/Snacks,False
+quick meal with pantry staples,semantic,8,41440,Veggie Standby Sandwich,Lunch/Snacks,True
+quick meal with pantry staples,semantic,9,116690,Quick!  I'm  Starving!  Dinner,One Dish Meal,True
+quick meal with pantry staples,semantic,10,153467,Meaty Macaroni and Cheese,Lunch/Snacks,True
+quick meal with pantry staples,tfidf,1,267533,Acorn Meal,Free Of...,True
+quick meal with pantry staples,tfidf,2,509104,Quick Beef Stroganoff,One Dish Meal,False
+quick meal with pantry staples,tfidf,3,342764,Quick Omelet,Breakfast,True
+quick meal with pantry staples,tfidf,4,252178,Whole Wheat Banana Flax Muffins,Quick Breads,False
+quick meal with pantry staples,tfidf,5,351551,Bread Maker Banana Oat Bread,Quick Breads,False
+quick meal with pantry staples,tfidf,6,268318,Quick and Easy Nachos,< 15 Mins,True
+quick meal with pantry staples,tfidf,7,162986,Passover Pecan Bars,Dessert,False
+quick meal with pantry staples,tfidf,8,164351,Almond-Apricot Macaroons,Dessert,True
+quick meal with pantry staples,tfidf,9,13049,Quick tomato and noodle soup,One Dish Meal,True
+quick meal with pantry staples,tfidf,10,248078,Frontier Muffins,Quick Breads,False
+healthy weeknight dinner for busy parents,semantic,1,136548,"Dinner for Two, Please James!",One Dish Meal,True
+healthy weeknight dinner for busy parents,semantic,2,153467,Meaty Macaroni and Cheese,Lunch/Snacks,True
+healthy weeknight dinner for busy parents,semantic,3,158556,Mother and Child Reunion,Lunch/Snacks,True
+healthy weeknight dinner for busy parents,semantic,4,173267,Easy Weeknight Chicken and Rice,Lunch/Snacks,True
+healthy weeknight dinner for busy parents,semantic,5,498169,Kid's Can Do Favorite Pizza,Vegetable,True
+healthy weeknight dinner for busy parents,semantic,6,181574,Saturday Morning Fry Up,Breakfast,True
+healthy weeknight dinner for busy parents,semantic,7,102044,Sloppy Moms,Lunch/Snacks,False
+healthy weeknight dinner for busy parents,semantic,8,116690,Quick!  I'm  Starving!  Dinner,One Dish Meal,True
+healthy weeknight dinner for busy parents,semantic,9,198847,Mom What's for Dinner Pasta,One Dish Meal,True
+healthy weeknight dinner for busy parents,semantic,10,320740,Mama's Dinner in a Dash,One Dish Meal,True
+healthy weeknight dinner for busy parents,tfidf,1,437847,Velveeta Nacho Bake,One Dish Meal,True
+healthy weeknight dinner for busy parents,tfidf,2,225754,Nacho Bake,Kid Friendly,True
+healthy weeknight dinner for busy parents,tfidf,3,421764,Taco Bake,Weeknight,False
+healthy weeknight dinner for busy parents,tfidf,4,480038,Kinky Breeze,Beverages,True
+healthy weeknight dinner for busy parents,tfidf,5,480039,Kinky Lemon-Lime,Beverages,True
+healthy weeknight dinner for busy parents,tfidf,6,458048,Chicken and Shells Dinner,< 60 Mins,False
+healthy weeknight dinner for busy parents,tfidf,7,196924,Tiny Turkey Dinner Cupcakes,Dessert,True
+healthy weeknight dinner for busy parents,tfidf,8,223588,Tex Mex Kraft Dinner,One Dish Meal,True
+healthy weeknight dinner for busy parents,tfidf,9,109569,Cheesy Beefy Taco Bake,One Dish Meal,True
+healthy weeknight dinner for busy parents,tfidf,10,338562,Macaroni and Cheese Taco Bake,One Dish Meal,True
+filling vegetarian meal high in iron,semantic,1,128575,Iron Rich Student Stew,Stew,True
+filling vegetarian meal high in iron,semantic,2,75849,Iron Rich Vegetable Juice,Smoothies,True
+filling vegetarian meal high in iron,semantic,3,276250,Iron Soup (Spinach and Lentil With a Punch),Asian,True
+filling vegetarian meal high in iron,semantic,4,222624,Vegetarian Meatloaf - Healthy,Lunch/Snacks,True
+filling vegetarian meal high in iron,semantic,5,434377,Vegetarian 'good Protein' Chili,Black Beans,True
+filling vegetarian meal high in iron,semantic,6,434376,Vegetarian 'good Protein' Chili,Black Beans,True
+filling vegetarian meal high in iron,semantic,7,223033,Vegan Lasagna,One Dish Meal,True
+filling vegetarian meal high in iron,semantic,8,175134,"Low Sodium Veggie ""pizza""",Lunch/Snacks,False
+filling vegetarian meal high in iron,semantic,9,343513,Vegan Lasagna,One Dish Meal,True
+filling vegetarian meal high in iron,semantic,10,508420,White Bean and Spinach Pizza,Lunch/Snacks,True
+filling vegetarian meal high in iron,tfidf,1,85245,Chinese Pretzels,Dessert,False
+filling vegetarian meal high in iron,tfidf,2,235262,Rosettes,Dessert,False
+filling vegetarian meal high in iron,tfidf,3,388476,Krum Kake,Dessert,False
+filling vegetarian meal high in iron,tfidf,4,273161,Old Fashioned Pizzells Made With Hand Held Pizzelle Iron.,Dessert,False
+filling vegetarian meal high in iron,tfidf,5,36628,Rosettes,Dessert,False
+filling vegetarian meal high in iron,tfidf,6,106708,Rosettes,Dessert,False
+filling vegetarian meal high in iron,tfidf,7,529958,Creme Brulee Waffles,Breakfast,False
+filling vegetarian meal high in iron,tfidf,8,200944,Vegetarian 'chicken' and  'sausage' Gumbo,Gumbo,False
+filling vegetarian meal high in iron,tfidf,9,441380,Easy Vegetarian Bean Hotdish,One Dish Meal,True
+filling vegetarian meal high in iron,tfidf,10,105467,Swedish Rosettes,Dessert,False
+spicy asian-inspired dish,semantic,1,497938,"""Not Asian Food""",Asian,True
+spicy asian-inspired dish,semantic,2,8779,Spicy Green Rice,Lunch/Snacks,True
+spicy asian-inspired dish,semantic,3,52068,Spicy Thai Chicken and Vegetables,Chicken,True
+spicy asian-inspired dish,semantic,4,233875,Nice 'n' Spicy Savoury Rice,Long Grain Rice,True
+spicy asian-inspired dish,semantic,5,24544,Spicy Eggs,Asian,True
+spicy asian-inspired dish,semantic,6,138910,Thai Spicy Rice & Pork,One Dish Meal,True
+spicy asian-inspired dish,semantic,7,193817,One Pan Spicy Rice,Rice,True
+spicy asian-inspired dish,semantic,8,111035,Spicy Thai Salad,Thai,True
+spicy asian-inspired dish,semantic,9,421670,Spicy Srilankan Rice,Asian,True
+spicy asian-inspired dish,semantic,10,127522,Kumquat's Spicy Oriental Stir-Fry,One Dish Meal,True
+spicy asian-inspired dish,tfidf,1,207580,Spicy Asian Dumpling Sauce,Sauces,True
+spicy asian-inspired dish,tfidf,2,437300,Spicy Asian Slaw,Asian,True
+spicy asian-inspired dish,tfidf,3,79876,Asian Sweet and Spicy Mustard,Fruit,True
+spicy asian-inspired dish,tfidf,4,423059,Asian Hooker,Beverages,True
+spicy asian-inspired dish,tfidf,5,519183,Sweet and Spicy Sauce,Sauces,True
+spicy asian-inspired dish,tfidf,6,496913,Meatballs in a Sweet 'n Spicy Asian Sauce With Warm Asian Slaw,Asian,True
+spicy asian-inspired dish,tfidf,7,315352,Sweet & Spicy Asian Dipping Sauce,Sauces,True
+spicy asian-inspired dish,tfidf,8,459985,Spicy Sushi Sauce,Sauces,True
+spicy asian-inspired dish,tfidf,9,508984,Asian Pear Salad,< 15 Mins,False
+spicy asian-inspired dish,tfidf,10,50000,Easy Spicy Asian Chicken Salad,One Dish Meal,True
+special occasion roasted meat,semantic,1,3332,Pot Roast II,Meat,True
+special occasion roasted meat,semantic,2,268592,Patrick's Camping-At-Home Pot Roast,One Dish Meal,True
+special occasion roasted meat,semantic,3,486489,Roast Beef and Sides on the Road #RSC,One Dish Meal,True
+special occasion roasted meat,semantic,4,146249,"Roast Beast (Ok, Beef)",One Dish Meal,True
+special occasion roasted meat,semantic,5,231194,Pot Roast by Diner,One Dish Meal,True
+special occasion roasted meat,semantic,6,61336,Ed Becker Memorial Pork Roast,Pork,True
+special occasion roasted meat,semantic,7,50569,2 Mom's Pot Roast,Meat,False
+special occasion roasted meat,semantic,8,167985,Forget-About-It Pot Roast,One Dish Meal,True
+special occasion roasted meat,semantic,9,84457,"A Pot Roast ""Worth Waiting On""",< 4 Hours,True
+special occasion roasted meat,semantic,10,387184,Roast Beef (Or Chicken or Pork or Duck) Salad,< 60 Mins,False
+special occasion roasted meat,tfidf,1,376717,Roasted Veggies on Brie Toast,Lunch/Snacks,False
+special occasion roasted meat,tfidf,2,453941,Roasted Garlic Mayonnaise,Sauces,False
+special occasion roasted meat,tfidf,3,414499,Roasted Cheesy Potatoes,Potato,False
+special occasion roasted meat,tfidf,4,175214,Barbecued Corn With Roasted Garlic Butter -  BBQ,Corn,False
+special occasion roasted meat,tfidf,5,243653,Roasted Poblano and Roasted Garlic Salsa,Sauces,False
+special occasion roasted meat,tfidf,6,187942,Party or Trail Snacks,Lunch/Snacks,False
+special occasion roasted meat,tfidf,7,385779,Garlic Lemonnaise,< 15 Mins,False
+special occasion roasted meat,tfidf,8,258591,Spicy Gorgonzola Spread With Roasted Red Peppers,Spreads,False
+special occasion roasted meat,tfidf,9,177589,Stuffed Focaccia With Roasted Pepper Vinaigrette,Lunch/Snacks,True
+special occasion roasted meat,tfidf,10,498215,Tuna Club Sandwiches With Roasted Pepper Sauce,Lunch/Snacks,False
+crispy baked finger foods,semantic,1,62330,Shalini Sarda's Crispy Golden Fingers,Breakfast,True
+crispy baked finger foods,semantic,2,412775,Crispy Chicken Fingers,High Protein,False
+crispy baked finger foods,semantic,3,53868,Easy Crunchy Chicken Fingers,Lunch/Snacks,True
+crispy baked finger foods,semantic,4,408007,Crispy Oven Baked Chicken Fingers,Lunch/Snacks,True
+crispy baked finger foods,semantic,5,459653,Crispy Chicken Fingers With Ontario Apple “fries”,Apple,False
+crispy baked finger foods,semantic,6,47569,Tried and True recipe for Crispy and Tasty Snack Coconut Fingers,Coconut,False
+crispy baked finger foods,semantic,7,224405,Pizza Crisps,Lunch/Snacks,True
+crispy baked finger foods,semantic,8,183378,Crunchy Salmon Fingers,One Dish Meal,False
+crispy baked finger foods,semantic,9,39734,Crispy Chicken Fingers with Spicy Honey Mustard,Lunch/Snacks,True
+crispy baked finger foods,semantic,10,209322,"""you Won't Believe They are Baked"" Chicken Fingers",Chicken Breast,False
+crispy baked finger foods,tfidf,1,408184,Wicked Witch Dippers,< 30 Mins,False
+crispy baked finger foods,tfidf,2,69810,Helen Smith's Finger Steaks,Steak,True
+crispy baked finger foods,tfidf,3,200760,Filbert Finger Cookies,Dessert,False
+crispy baked finger foods,tfidf,4,293722,Ferret Duck Soup,< 15 Mins,False
+crispy baked finger foods,tfidf,5,240940,"Serviette/Napkin Folding, Another Restaurant Favourite.",< 15 Mins,False
+crispy baked finger foods,tfidf,6,148726,Beer Batter,Low Protein,False
+crispy baked finger foods,tfidf,7,212595,The Best Finger Food Ever,Greek,False
+crispy baked finger foods,tfidf,8,525742,Raspberry Trifle,Dessert,False
+crispy baked finger foods,tfidf,9,147925,Grandmother's Sugar Cookies,Dessert,False
+crispy baked finger foods,tfidf,10,119296,Goose or Duck Finger Steaks,Wild Game,False
